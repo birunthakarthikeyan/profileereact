@@ -1,8 +1,14 @@
+
 import React from "react";
 import ProfileCard from "./Components/ProfileCard"; 
-import "./Components/ProfileCard.css"; 
+import "./Components/ProfileCard.css";
 
-function App() {
-  return <ProfileCard />;
-}
+const App = () => {
+  return (
+    <div>
+      <ProfileCard />
+    </div>
+  );
+};
+
 export default App;
